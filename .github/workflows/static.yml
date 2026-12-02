@@ -1,3 +1,15 @@
+name: Deploy static content to Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
 # Allow only 1 concurrent deployment, skipping queued runs or waiting for
 # in-progress runs as we want to allow these production deployments to complete.
 concurrency:
