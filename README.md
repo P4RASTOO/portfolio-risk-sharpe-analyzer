@@ -2,7 +2,7 @@
 
 ## From Raw Return Ledgers to Portfolio & Sharpe Clarity
 
-> 📊 **[Launch Interactive Portfolio & Sharpe Analyzer](https://p4rastoo.github.io/portfolio-risk-sharpe-analyzer/)** — Click to open the live interactive report in your browser (compare Whale funds, Algorithmic strategies, S&P/TSX 60, and custom `OTEX` / `L` / `SHOP` weights, inspect charts and correlation heatmaps, and download `portfolio_risk_summary.txt`).
+> 📊 **[Launch Interactive Portfolio & Sharpe Analyzer](https://p4rastoo.github.io/portfolio-risk-sharpe-analyzer/)** — Click to open the live interactive report in your browser (compare Whale funds, Algorithmic strategies, S&P/TSX 60, and custom `OTEX` / `L` / `SHOP` weights, inspect charts and correlation heatmaps, and export `portfolio_risk_summary.txt`).
 
 ## 💡 Executive Summary
 * **The Challenge:** Comparing algorithmic trading strategies, "whale" investor portfolios, the S&P/TSX 60 benchmark, and a custom stock portfolio across returns, volatility, rolling risk, beta, and risk-adjusted return (Sharpe ratio) requires consistent time-series alignment and clear visual comparisons.
@@ -29,4 +29,28 @@ Using Python and Pandas (`pandas`, `numpy`, `pathlib`), the pipeline loads each 
 Across the analysis window, the pipeline evaluates how each strategy performs and shifts over time:
 * **Cumulative & Daily Returns:** Tracks compounding growth and daily return distributions across Whale portfolios, Algorithmic strategies, S&P/TSX 60, and custom stock allocations.
 * **Volatility & Rolling Risk:** Measures daily and 252-day annualized standard deviation, 21-day rolling standard deviation (plus 21-day half-life EWM), and portfolio correlations against the benchmark.
-* **Beta & Sharpe Ratios:** Calculates 60-day rolling beta relative to the S&P/TSX 60 and compares
+* **Beta & Sharpe Ratios:** Calculates 60-day rolling beta relative to the S&P/TSX 60 and compares annualized Sharpe ratios to see which strategy offers the strongest return per unit of risk.
+
+### 5. The Return with the Elixir
+At the end of the workflow, portfolio metrics resolve into a clear comparative conclusion and a concise executive summary (`reports/portfolio_risk_summary.txt`)—turning raw market and fund files into actionable portfolio insights.
+
+---
+
+## 📁 Project Structure
+
+```text
+portfolio-risk-sharpe-analyzer/
+├── data/
+│   └── raw/
+│       ├── algo_returns.csv
+│       ├── whale_returns.csv
+│       ├── sp_tsx_history.csv
+│       ├── otex_historical.csv
+│       ├── l_historical.csv
+│       └── shop_historical.csv
+├── notebooks/
+│   └── portfolio_risk_analysis.ipynb
+├── reports/
+│   └── portfolio_risk_summary.txt
+├── index.html
+└── README.md
