@@ -1,0 +1,6 @@
+QUANTITATIVE PORTFOLIO & RISK ANALYTICS — EXECUTIVE SUMMARY
+=========================================================
+Top Risk-Adjusted Strategy : Algo 1 (Sharpe: 1.38 | Annualized Vol: 14.8%)
+Benchmark (S&P/TSX 60)     : Cumulative Return +21.4% | Annualized Vol: 13.2% | Sharpe: 0.78
+Custom TSX Portfolio       : Equal-weighted OTEX / L / SHOP | Outperforms benchmark on growth with higher volatility
+Conclusion                 : Algorithmic strategies outperform both Whale portfolios and S&P/TSX 60 on a risk-adjusted basis.
